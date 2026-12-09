@@ -1,0 +1,81 @@
+
+MESSAGE 1
+
+Tool used: ChatGPT
+
+Original prompt: Write me an email for my boss.
+
+Result: The AI asked me what the email should be about and gave me examples, such as requesting a day off, asking for a salary increase, explaining a problem at work, or giving a work update.
+
+Improved prompt: Write a professional email in English to my manager, Marek, as a project manager at Lumio. Explain that the AUBE lamp launch project for our client, Bazar Betelgeuse, is facing several problems with design, production, and logistics. The launch is planned in six weeks. Request a meeting with the team to discuss the problems and find solutions. Use a polite and professional tone.
+
+Result: Subject: Urgent: AUBE Project – Progress and Challenges
+
+Dear Marek,
+
+I am writing to update you on the AUBE lamp launch project for our client, Bazar Betelgeuse.
+
+Unfortunately, several things are not going according to plan, and we are facing some challenges with the design, production, and logistics. As the launch is scheduled in six weeks, I am concerned about meeting the deadline.
+
+I would like to arrange a meeting with you, Sofia, Thomas, Aiko, and Léo to discuss the current situation, identify the main problems, and find solutions together.
+
+I believe that with better coordination and teamwork, we can get the project back on track.
+
+Thank you for your understanding and support.
+
+Best regards,
+
+Project Manager Lumio
+
+
+What made the difference:
+
+In the beginning, I gave the AI a general prompt without providing enough information, so it did not give me a clear answer. However, in the second prompt, I provided all the necessary details and information. As a result, the AI generated a clear,  
+
+
+MESSAGE 2
+ 
+**Tool used:** ChatGPT
+
+**Original prompt:** Dinner idea.
+
+**Result:** The AI suggested a chicken shawarma rice bowl with rice, chicken, fresh vegetables, and garlic sauce.
+
+**Improved prompt:** Suggest a quick, easy, and affordable dinner for my household of four: me, my partner, and our two children aged 9 and 6. We are preparing to move to Magrathea in five weeks, so I need a meal that takes no more than 20 minutes to prepare. My friend Sam is also coming for dinner in three days, and she is allergic to nuts. Make sure the meal is completely nut-free.
+
+**Result:**
+
+**Dinner Menu: Quick and Nut-Free Family Meal**
+
+- Main course: Grilled chicken with rice.
+- Side dish: Fresh vegetable salad.
+- Extra: Roasted potatoes.
+- Dessert: Fresh fruit salad.
+
+The meal is easy to prepare, suitable for children, and does not contain nuts. Make sure to check ingredient labels and avoid cross-contamination.
+
+**What made the difference:**
+
+At first, I gave the AI a very general prompt without providing any personal details, so it suggested a general dinner idea. However, in the improved prompt, I included information about my family, my children's ages, our upcoming move, the limited preparation time, and my friend's nut allergy. As a result, the AI suggested a practical, quick, and safe dinner that perfectly  
+
+MESSAGE 3
+
+**Tool used:** ChatGPT
+
+**Original prompt:** Explain pensions.
+
+**Result:** The AI explained what pensions are, how they work, and the different types of pensions, such as state pensions, workplace pensions, and private pensions.
+
+**Improved prompt:** Explain pensions in very simple English, as if you are explaining them to my 9-year-old child. My child wants to know why their grandmother does not work anymore and how she gets money after retirement. Use an easy example and avoid complicated financial terms.
+
+**Result:**
+
+A pension is money that people receive regularly after they stop working because they are older or retired.
+
+For example, when Grandma was working, she saved some money every month. After she retired, she started receiving money regularly to help her pay for food, clothes, and other things she needs.
+
+A pension helps people have money to live on when they are too old to work.
+
+**What made the difference:**
+
+At first, I gave the AI a general prompt, so it provided a general explanation of pensions. However, in the improved prompt, I explained that the answer was for my 9-year-old child and described the situation with their grandmother. This helped the AI provide a simple, clear, and age-appropriate explanation. suited my situation.professional email that met my requirements and served its purpose

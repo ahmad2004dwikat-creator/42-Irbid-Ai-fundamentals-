@@ -1,0 +1,35 @@
+
+
+## **1. NOTICE PERIOD IN THE LEASE**
+
+The lease requires the tenant to give THREE (3) MONTHS' notice, under Article 6.1.
+
+## **2. REDUCED NOTICE PERIOD**
+
+- **Possible:** YES.
+- **Reason(s):** The flat is in Light City, which is expressly listed in the Appendix to the Housing Code as a high-demand rental area.
+- **Article(s) of the Housing Code:** Article L-213(1°) provides:
+
+“The notice period is reduced to one month in the following cases:\
+&#x20; 1° the home is located in a high-demand rental area, as listed in the appendix to this title;”
+
+&#x20; The tenant must state this reason in the notice letter and provide proof when sending it, as required by Article L-213.
+
+## **3. EARLIEST DEPARTURE**
+
+- **Letter sent:** Today (8 December 2026).
+- **Estimated receipt by the landlord:** In 2 days (10 December 2026). This is an estimate; the actual date must be confirmed by the delivery receipt.
+- **Earliest possible departure:** 10 January 2027, one month after the landlord receives the notice, under Articles L-213 and L-214.
+- **Compatible with the move in 5 weeks:** NO, if the tenant will remain in the flat until the planned move date.
+- **Explanation:** Five weeks from 8 December 2026 is approximately 12 January 2027. That is two days after the one-month notice period would end on 10 January 2027. To avoid rent beyond the notice period, the tenant should leave by 10 January 2027. Article L-214 says the notice period starts when the landlord receives the letter. Article L-215 says the tenant owes rent and charges only for the duration of the notice period, unless a new tenant occupies the home earlier with the landlord's agreement. The actual end date depends on the landlord's actual receipt date. The tenant should keep proof of delivery and send the notice using one of the methods listed in Article L-214.
+
+## **4. FORBIDDEN CLAUSES**
+
+| Lease clause (article) | What it says                                                                                            | Housing Code article that forbids it                                                                         |
+| ---------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| Article 4.2            | Imposes a penalty of 10% of the rent for each week of late payment.                                     | Article L-220(b): forbids penalties or fines for late payment of rent or charges.                            |
+| Article 7.3            | Requires the tenant to insure the home exclusively with VOGON INSURANCE, the landlord's chosen insurer. | Article L-220(d): forbids requiring the tenant to take out insurance with an insurer chosen by the landlord. |
+| Article 7.5            | Strictly forbids keeping any pet whatsoever.                                                            | Article L-220(c): forbids clauses prohibiting pets, except species classified as dangerous.                  |
+
+**Conclusion:** Under Article L-220, these clauses are deemed unwritten and have no effect. The rest of the contract continues to apply.
+
