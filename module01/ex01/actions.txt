@@ -1,0 +1,9 @@
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Send 3D renders of the 3 lamps in matt brass finish to Helena Brandt | Sofia Reyes | In 3 days (5 days from 2 days ago) |
+| Produce 3 prototypes in matt brass finish | Thomas Petit | In 9 days (10 days from yesterday) |
+| Confirm exact globe quantity (1,500 or 1,800) to Aiko Nguyen for transport booking | You (Project Manager) | In 4 days (6 days from 2 days ago) |
+| Send short status update on AUBE (status, risks, recommendations) for management committee | You (Project Manager) | In 2 days before 9am (3 days from yesterday) |
+| Schedule a call with Helena Brandt and give a firm answer on the order quantities (1,500 for launch + 300 one week later) | You (Project Manager) | In the next few days |
+| Confirm packaging file deadline and client approval requirement to Sofia Reyes for the new logo update | You (Project Manager) | Today / As soon as possible |
+| Update AUBE packaging with the new Bazar Betelgeuse logo | Sofia Reyes | To be confirmed (after logo launch in 10 days) |
